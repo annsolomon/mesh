@@ -1,0 +1,39 @@
+# secrets & local config
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+keystore.properties
+backend/.demo-credentials.json
+
+# node
+node_modules/
+backend/uploads/
+backend/openapi.json
+npm-debug.log*
+
+# android / gradle
+NexaApp/.gradle/
+NexaApp/build/
+NexaApp/app/build/
+NexaApp/local.properties
+NexaApp/dist/
+NexaApp/.idea/
+*.iml
+captures/
+
+# os / editors
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# nexa.sh run logs and reports
+.run/
+
+# exported bundles
+/nexa-*.zip
+
+# the public development signing key is committed on purpose (see NexaApp/app/build.gradle.kts)
+!NexaApp/app/dev-signing.p12

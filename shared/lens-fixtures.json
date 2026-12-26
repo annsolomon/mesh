@@ -1,0 +1,397 @@
+{
+  "engine": "nexa-lens-rules-v1",
+  "cases": [
+    {
+      "text": "Water level rising fast at the lower crossing, trail flooded",
+      "topic": "ENVIRONMENT",
+      "topics": [
+        "ENVIRONMENT",
+        "INFRASTRUCTURE",
+        "TOURISM"
+      ],
+      "intent": "WARNING",
+      "severity": "HIGH",
+      "sentiment": -1,
+      "signalSuggested": true,
+      "keywords": [
+        "flooded",
+        "water level",
+        "crossing",
+        "trail"
+      ],
+      "suggestedTitle": "Water level rising fast at the lower crossing, trail flooded"
+    },
+    {
+      "text": "Bridge near Lower Crossing looks damaged after heavy rain",
+      "topic": "INFRASTRUCTURE",
+      "topics": [
+        "INFRASTRUCTURE",
+        "ENVIRONMENT"
+      ],
+      "intent": "COMPLAINT",
+      "severity": "HIGH",
+      "sentiment": -1,
+      "signalSuggested": true,
+      "keywords": [
+        "bridge",
+        "crossing",
+        "rain"
+      ],
+      "suggestedTitle": "Bridge near Lower Crossing looks damaged after heavy rain"
+    },
+    {
+      "text": "Bus route 17 is blocked by flooding again, buses not running",
+      "topic": "TRANSPORT",
+      "topics": [
+        "TRANSPORT",
+        "ENVIRONMENT"
+      ],
+      "intent": "COMPLAINT",
+      "severity": "HIGH",
+      "sentiment": -1,
+      "signalSuggested": true,
+      "keywords": [
+        "bus",
+        "buses",
+        "route",
+        "flooding"
+      ],
+      "suggestedTitle": "Bus route 17 is blocked by flooding again, buses not running"
+    },
+    {
+      "text": "Sunrise from the ridge was incredible today",
+      "topic": "GENERAL",
+      "topics": [],
+      "intent": "OBSERVATION",
+      "severity": "LOW",
+      "sentiment": 1,
+      "signalSuggested": false,
+      "keywords": [],
+      "suggestedTitle": "Sunrise from the ridge was incredible today"
+    },
+    {
+      "text": "Signboard missing at the western trail fork, people keep getting lost",
+      "topic": "TOURISM",
+      "topics": [
+        "TOURISM",
+        "SAFETY"
+      ],
+      "intent": "OBSERVATION",
+      "severity": "LOW",
+      "sentiment": 0,
+      "signalSuggested": false,
+      "keywords": [
+        "trail",
+        "missing"
+      ],
+      "suggestedTitle": "Signboard missing at the western trail fork, people keep getting lost"
+    },
+    {
+      "text": "Huge pothole on the road outside the station. Bikes are falling!",
+      "topic": "INFRASTRUCTURE",
+      "topics": [
+        "INFRASTRUCTURE",
+        "TRANSPORT"
+      ],
+      "intent": "OBSERVATION",
+      "severity": "MODERATE",
+      "sentiment": 0,
+      "signalSuggested": false,
+      "keywords": [
+        "road",
+        "pothole",
+        "station"
+      ],
+      "suggestedTitle": "Huge pothole on the road outside the station."
+    },
+    {
+      "text": "Why is the streetlight on 4th avenue still broken? please fix",
+      "topic": "INFRASTRUCTURE",
+      "topics": [
+        "INFRASTRUCTURE"
+      ],
+      "intent": "COMPLAINT",
+      "severity": "LOW",
+      "sentiment": 0,
+      "signalSuggested": true,
+      "keywords": [
+        "streetlight"
+      ],
+      "suggestedTitle": "Why is the streetlight on 4th avenue still broken?"
+    },
+    {
+      "text": "Is the bridge open today?",
+      "topic": "INFRASTRUCTURE",
+      "topics": [
+        "INFRASTRUCTURE"
+      ],
+      "intent": "QUESTION",
+      "severity": "LOW",
+      "sentiment": 0,
+      "signalSuggested": false,
+      "keywords": [
+        "bridge"
+      ],
+      "suggestedTitle": "Is the bridge open today?"
+    },
+    {
+      "text": "Thank you, the new road is great",
+      "topic": "INFRASTRUCTURE",
+      "topics": [
+        "INFRASTRUCTURE"
+      ],
+      "intent": "PRAISE",
+      "severity": "LOW",
+      "sentiment": 1,
+      "signalSuggested": false,
+      "keywords": [
+        "road"
+      ],
+      "suggestedTitle": "Thank you, the new road is great"
+    },
+    {
+      "text": "Fire near the market, people are trapped, call an ambulance",
+      "topic": "SAFETY",
+      "topics": [
+        "SAFETY",
+        "COMMERCE",
+        "HEALTH"
+      ],
+      "intent": "OBSERVATION",
+      "severity": "CRITICAL",
+      "sentiment": 0,
+      "signalSuggested": true,
+      "keywords": [
+        "fire",
+        "trapped",
+        "market",
+        "ambulance"
+      ],
+      "suggestedTitle": "Fire near the market, people are trapped, call an ambulance"
+    },
+    {
+      "text": "Garbage has not been collected for a week in our ward",
+      "topic": "ENVIRONMENT",
+      "topics": [
+        "ENVIRONMENT",
+        "GOVERNANCE"
+      ],
+      "intent": "OBSERVATION",
+      "severity": "MODERATE",
+      "sentiment": 0,
+      "signalSuggested": false,
+      "keywords": [
+        "garbage",
+        "ward"
+      ],
+      "suggestedTitle": "Garbage has not been collected for a week in our ward"
+    },
+    {
+      "text": "It would be nice to have more benches at the beach",
+      "topic": "TOURISM",
+      "topics": [
+        "TOURISM"
+      ],
+      "intent": "OBSERVATION",
+      "severity": "LOW",
+      "sentiment": 0,
+      "signalSuggested": false,
+      "keywords": [
+        "beach"
+      ],
+      "suggestedTitle": "It would be nice to have more benches at the beach"
+    },
+    {
+      "text": "Doctor at the clinic was very helpful today",
+      "topic": "HEALTH",
+      "topics": [
+        "HEALTH"
+      ],
+      "intent": "OBSERVATION",
+      "severity": "LOW",
+      "sentiment": 1,
+      "signalSuggested": false,
+      "keywords": [
+        "clinic",
+        "doctor"
+      ],
+      "suggestedTitle": "Doctor at the clinic was very helpful today"
+    },
+    {
+      "text": "Exam fees at the college went up again, this is unfair",
+      "topic": "EDUCATION",
+      "topics": [
+        "EDUCATION"
+      ],
+      "intent": "COMPLAINT",
+      "severity": "LOW",
+      "sentiment": 0,
+      "signalSuggested": true,
+      "keywords": [
+        "college",
+        "exam",
+        "fees"
+      ],
+      "suggestedTitle": "Exam fees at the college went up again, this is unfair"
+    },
+    {
+      "text": "Power cut since morning and no update from the corporation",
+      "topic": "INFRASTRUCTURE",
+      "topics": [
+        "INFRASTRUCTURE",
+        "GOVERNANCE"
+      ],
+      "intent": "OBSERVATION",
+      "severity": "LOW",
+      "sentiment": 0,
+      "signalSuggested": false,
+      "keywords": [
+        "power cut",
+        "corporation"
+      ],
+      "suggestedTitle": "Power cut since morning and no update from the corporation"
+    },
+    {
+      "text": "Stray dogs chasing kids near the school, dangerous",
+      "topic": "SAFETY",
+      "topics": [
+        "SAFETY",
+        "EDUCATION"
+      ],
+      "intent": "OBSERVATION",
+      "severity": "HIGH",
+      "sentiment": -1,
+      "signalSuggested": true,
+      "keywords": [
+        "dangerous",
+        "stray dogs",
+        "school"
+      ],
+      "suggestedTitle": "Stray dogs chasing kids near the school, dangerous"
+    },
+    {
+      "text": "Anyone know a good cafe near the metro?",
+      "topic": "GENERAL",
+      "topics": [],
+      "intent": "QUESTION",
+      "severity": "LOW",
+      "sentiment": 1,
+      "signalSuggested": false,
+      "keywords": [],
+      "suggestedTitle": "Anyone know a good cafe near the metro?"
+    },
+    {
+      "text": "Landslide on the ghat road, avoid travel tonight",
+      "topic": "INFRASTRUCTURE",
+      "topics": [
+        "INFRASTRUCTURE",
+        "ENVIRONMENT"
+      ],
+      "intent": "WARNING",
+      "severity": "CRITICAL",
+      "sentiment": 0,
+      "signalSuggested": true,
+      "keywords": [
+        "road",
+        "landslide"
+      ],
+      "suggestedTitle": "Landslide on the ghat road, avoid travel tonight"
+    },
+    {
+      "text": "Vendors are overcharging tourists at the viewpoint",
+      "topic": "TOURISM",
+      "topics": [
+        "TOURISM",
+        "COMMERCE"
+      ],
+      "intent": "OBSERVATION",
+      "severity": "LOW",
+      "sentiment": 0,
+      "signalSuggested": false,
+      "keywords": [
+        "viewpoint",
+        "tourists",
+        "overcharging",
+        "vendors"
+      ],
+      "suggestedTitle": "Vendors are overcharging tourists at the viewpoint"
+    },
+    {
+      "text": "lovely rain today",
+      "topic": "ENVIRONMENT",
+      "topics": [
+        "ENVIRONMENT"
+      ],
+      "intent": "OBSERVATION",
+      "severity": "LOW",
+      "sentiment": 0,
+      "signalSuggested": false,
+      "keywords": [
+        "rain"
+      ],
+      "suggestedTitle": "lovely rain today"
+    },
+    {
+      "text": "Smoke everywhere, it is getting hard to breathe",
+      "topic": "ENVIRONMENT",
+      "topics": [
+        "ENVIRONMENT"
+      ],
+      "intent": "OBSERVATION",
+      "severity": "LOW",
+      "sentiment": 0,
+      "signalSuggested": false,
+      "keywords": [
+        "smoke"
+      ],
+      "suggestedTitle": "Smoke everywhere, it is getting hard to breathe"
+    },
+    {
+      "text": "A really long sentence that keeps going and going without any punctuation at all so the title has to be shortened somewhere sensible",
+      "topic": "GENERAL",
+      "topics": [],
+      "intent": "OBSERVATION",
+      "severity": "LOW",
+      "sentiment": 0,
+      "signalSuggested": false,
+      "keywords": [],
+      "suggestedTitle": "A really long sentence that keeps going and going without any punctuation at…"
+    },
+    {
+      "text": "Mosquitoes everywhere and two dengue cases on our street. Please send sanitation workers.",
+      "topic": "HEALTH",
+      "topics": [
+        "HEALTH"
+      ],
+      "intent": "REQUEST",
+      "severity": "LOW",
+      "sentiment": 0,
+      "signalSuggested": true,
+      "keywords": [
+        "dengue",
+        "mosquitoes",
+        "sanitation"
+      ],
+      "suggestedTitle": "Mosquitoes everywhere and two dengue cases on our street."
+    },
+    {
+      "text": "Traffic signal light broken at the junction, accident risk",
+      "topic": "TRANSPORT",
+      "topics": [
+        "TRANSPORT",
+        "SAFETY"
+      ],
+      "intent": "COMPLAINT",
+      "severity": "HIGH",
+      "sentiment": -1,
+      "signalSuggested": true,
+      "keywords": [
+        "traffic",
+        "signal light",
+        "junction",
+        "accident"
+      ],
+      "suggestedTitle": "Traffic signal light broken at the junction, accident risk"
+    }
+  ]
+}

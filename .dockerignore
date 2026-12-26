@@ -1,0 +1,10 @@
+**/node_modules
+**/.env
+**/.env.*
+backend/uploads
+backend/.demo-credentials.json
+NexaApp
+brand/*.png
+.git
+.github
+docs
