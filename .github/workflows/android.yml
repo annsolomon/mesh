@@ -31,7 +31,7 @@ jobs:
       NEXA_API_URL: ${{ github.event.inputs.api_url || vars.NEXA_API_URL || 'http://10.0.2.2:8080' }}
       HAS_KEYSTORE: ${{ secrets.NEXA_KEYSTORE_BASE64 != '' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: actions/setup-java@v4
         with:
